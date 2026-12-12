@@ -41,6 +41,7 @@ I used Generative AI tools, including Google Gemini and ChatGPT, as learning ass
 5. *Project 5 – Chapter 8: Dimensionality Reduction*
 6. *Project 6 – Chapter 10: Artificial Neural Networks*
 7. *Project 7 – Chapter 16: Natural Language Processing*
+8. [*Python Week 2 – Arithmetic, Loops, and Conditional Logic*](https://colab.research.google.com/drive/11QYAR7GR10e4ZWs9BF09SQ5QBHMuDE-2?usp=sharing)
 
 ## Link to the Project Notebooks:
 
